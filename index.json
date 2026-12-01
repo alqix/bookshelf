@@ -1,0 +1,32 @@
+[
+  {
+    "file": "dune.md",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "status": "finished",
+    "rating": "5/5",
+    "pages": 688,
+    "date": "2026-10-14",
+    "color": "#4d351d"
+  },
+  {
+    "file": "neuromancer.md",
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "status": "finished",
+    "rating": "4.5/5",
+    "pages": 271,
+    "date": "2026-11-03",
+    "color": "#1d2b42"
+  },
+  {
+    "file": "the-unix-programming-environment.md",
+    "title": "The Unix Programming Environment",
+    "author": "Brian W. Kernighan & Rob Pike",
+    "status": "reading",
+    "rating": "",
+    "pages": 357,
+    "color": "#1b382c"
+  },
+  "clean-code.md"
+]
