@@ -1,32 +1,490 @@
 [
   {
-    "file": "dune.md",
-    "title": "Dune",
-    "author": "Frank Herbert",
-    "status": "finished",
-    "rating": "5/5",
+    "file": "monte-cristo-kontu-1.md",
+    "title": "Monte Cristo Kontu - I",
+    "author": "Alexandre Dumas",
+    "status": "done",
+    "pages": 764,
+    "color": "#d9d2c5"
+  },
+  {
+    "file": "budala.md",
+    "title": "Budala",
+    "author": "Fyodor Dostoyevski",
+    "status": "done",
+    "pages": 784,
+    "color": "#dfd8cc"
+  },
+  {
+    "file": "karamazov-kardesler.md",
+    "title": "Karamazov Kardeşler",
+    "author": "Fyodor Dostoyevski",
+    "status": "done",
+    "pages": 1040,
+    "color": "#ded7ca"
+  },
+  {
+    "file": "csharp-egitim-kitabi.md",
+    "title": "C# Eğitim Kitabı",
+    "author": "",
+    "status": "done",
+    "pages": 472,
+    "color": "#1d2226"
+  },
+  {
+    "file": "yakin-tarihin-gercekleri.md",
+    "title": "Yakın Tarihin Gerçekleri",
+    "author": "İlber Ortaylı",
+    "status": "done",
+    "pages": 352,
+    "color": "#232a34"
+  },
+  {
+    "file": "gok-ile-yer-arasinda.md",
+    "title": "Gök İle Yer Arasında",
+    "author": "Otto Ludwig",
+    "status": "done",
+    "pages": 240,
+    "color": "#453d38"
+  },
+  {
+    "file": "yuzuklerin-efendisi.md",
+    "title": "Yüzüklerin Efendisi (Tek Cilt Özel Basım)",
+    "author": "J.R.R. Tolkien",
+    "status": "done",
+    "pages": 1026,
+    "color": "#1e2736"
+  },
+  {
+    "file": "enver.md",
+    "title": "Enver",
+    "author": "Murat Bardakçı",
+    "status": "done",
+    "pages": 784,
+    "color": "#5e3338"
+  },
+  {
+    "file": "monte-cristo-kontu-2.md",
+    "title": "Monte Cristo Kontu - II",
+    "author": "Alexandre Dumas",
+    "status": "done",
+    "pages": 788,
+    "color": "#dfd8cc"
+  },
+  {
+    "file": "suc-ve-ceza.md",
+    "title": "Suç ve Ceza",
+    "author": "Fyodor Dostoyevski",
+    "status": "done",
+    "pages": 704,
+    "color": "#dfd8cc"
+  },
+  {
+    "file": "savas-ve-baris-2.md",
+    "title": "Savaş ve Barış - II",
+    "author": "Lev Tolstoy",
+    "status": "done",
+    "pages": 904,
+    "color": "#ded7ca"
+  },
+  {
+    "file": "notre-damein-kamburu.md",
+    "title": "Notre-Dame'ın Kamburu",
+    "author": "Victor Hugo",
+    "status": "done",
+    "pages": 572,
+    "color": "#dfd8cc"
+  },
+  {
+    "file": "sen-kimsin.md",
+    "title": "Sen Kimsin?",
+    "author": "Yılmaz Özdil",
+    "status": "done",
+    "pages": 448,
+    "color": "#ece8df"
+  },
+  {
+    "file": "yeni-baslayanlar-ve-cocuklar-icin-cs-programlama.md",
+    "title": "Yeni Başlayanlar ve Çocuklar İçin C# Programlama",
+    "author": "Murat Yücedağ",
+    "status": "done",
+    "pages": 176,
+    "color": "#162d47"
+  },
+  {
+    "file": "sinekli-bakkal.md",
+    "title": "Sinekli Bakkal",
+    "author": "Halide Edib Adıvar",
+    "status": "done",
+    "pages": 424,
+    "color": "#879cc4"
+  },
+  {
+    "file": "seytan-donemeci.md",
+    "title": "Şeytan Dönemeci",
+    "author": "Agatha Christie",
+    "status": "done",
+    "pages": 176,
+    "color": "#3d4657"
+  },
+  {
+    "file": "kardelen.md",
+    "title": "Kardelen",
+    "author": "Hamdullah Köseoğlu",
+    "status": "done",
+    "pages": 192,
+    "color": "#d95b38"
+  },
+  {
+    "file": "yaban.md",
+    "title": "Yaban",
+    "author": "Yakup Kadri Karaosmanoğlu",
+    "status": "done",
+    "pages": 214,
+    "color": "#d6cbb8"
+  },
+  {
+    "file": "oluler-evinden-anilar.md",
+    "title": "Ölüler Evinden Anılar",
+    "author": "Fyodor Dostoyevski",
+    "status": "done",
+    "pages": 355,
+    "color": "#6e2934"
+  },
+  {
+    "file": "beyaz-zambaklar-ulkesinde.md",
+    "title": "Beyaz Zambaklar Ülkesinde",
+    "author": "Grigory Petrov",
+    "status": "done",
+    "pages": 229,
+    "color": "#a82430"
+  },
+  {
+    "file": "sefiller.md",
+    "title": "Sefiller",
+    "author": "Victor Hugo",
+    "status": "done",
+    "pages": 224,
+    "color": "#87a389"
+  },
+  {
+    "file": "harry-potter-ve-felsefe-tasi.md",
+    "title": "Harry Potter ve Felsefe Taşı",
+    "author": "J.K. Rowling",
+    "status": "done",
+    "pages": 276,
+    "color": "#231f20"
+  },
+  {
+    "file": "el-kizi.md",
+    "title": "El Kızı",
+    "author": "Orhan Kemal",
+    "status": "done",
+    "pages": 400,
+    "color": "#235c53"
+  },
+  {
+    "file": "tuncay-terzihanesi.md",
+    "title": "Tuncay Terzihanesi",
+    "author": "Sunay Akın",
+    "status": "done",
+    "pages": 204,
+    "color": "#b82e39"
+  },
+  {
+    "file": "seytan-ayrintida-gizlidir.md",
+    "title": "Şeytan Ayrıntıda Gizlidir",
+    "author": "Ahmet Ümit",
+    "status": "done",
+    "pages": 200,
+    "color": "#1e6e8c"
+  },
+  {
+    "file": "frida-kahlo.md",
+    "title": "Frida Kahlo",
+    "author": "María Hesse",
+    "status": "done",
+    "pages": 152,
+    "color": "#d8e3e8"
+  },
+  {
+    "file": "baba-ve-pic.md",
+    "title": "Baba ve Piç",
+    "author": "Elif Şafak",
+    "status": "done",
+    "pages": 420,
+    "color": "#d92b3a"
+  },
+  {
+    "file": "harry-potter-ve-ates-kadehi.md",
+    "title": "Harry Potter ve Ateş Kadehi",
+    "author": "J.K. Rowling",
+    "status": "done",
+    "pages": 664,
+    "color": "#2b292e"
+  },
+  {
+    "file": "masal-terapi.md",
+    "title": "Masal Terapi",
+    "author": "Judith Malika Liberman",
+    "status": "done",
+    "pages": 288,
+    "color": "#50a8e0"
+  },
+  {
+    "file": "masal-masali.md",
+    "title": "Masal Masalı",
+    "author": "Vasıf Öngören",
+    "status": "done",
+    "pages": 128,
+    "color": "#f2b8a2"
+  },
+  {
+    "file": "kuyruklu-yildiz-altinda-bir-izdivac.md",
+    "title": "Kuyruklu Yıldız Altında Bir İzdivaç",
+    "author": "Hüseyin Rahmi Gürpınar",
+    "status": "done",
+    "pages": 228,
+    "color": "#6f598f"
+  },
+  {
+    "file": "1984.md",
+    "title": "1984",
+    "author": "George Orwell",
+    "status": "done",
+    "pages": 350,
+    "color": "#1d1b22"
+  },
+  {
+    "file": "cesur-yeni-dunya.md",
+    "title": "Cesur Yeni Dünya",
+    "author": "Aldous Huxley",
+    "status": "done",
+    "pages": 272,
+    "color": "#202e54"
+  },
+  {
+    "file": "icimde-kalmasin.md",
+    "title": "İçimde Kalmasın",
+    "author": "Ahmet Sever",
+    "status": "done",
+    "pages": 296,
+    "color": "#c91e5a"
+  },
+  {
+    "file": "yildiz-kizi.md",
+    "title": "Yıldız Kızı",
+    "author": "Jerry Spinelli",
+    "status": "done",
+    "pages": 216,
+    "color": "#4f213a"
+  },
+  {
+    "file": "apartman-cocuklari.md",
+    "title": "Apartman Çocukları",
+    "author": "Rıfat Ilgaz",
+    "status": "done",
+    "pages": 292,
+    "color": "#262324"
+  },
+  {
+    "file": "korluk.md",
+    "title": "Körlük",
+    "author": "José Saramago",
+    "status": "done",
+    "pages": 332,
+    "color": "#e8dec8"
+  },
+  {
+    "file": "sineklerin-tanrisi.md",
+    "title": "Sineklerin Tanrısı",
+    "author": "William Golding",
+    "status": "done",
+    "pages": 272,
+    "color": "#dfd4bc"
+  },
+  {
+    "file": "ucurtma-avcisi.md",
+    "title": "Uçurtma Avcısı",
+    "author": "Khaled Hosseini",
+    "status": "done",
+    "pages": 375,
+    "color": "#29487d"
+  },
+  {
+    "file": "kinyas-ve-kayra.md",
+    "title": "Kinyas ve Kayra",
+    "author": "Hakan Günday",
+    "status": "done",
+    "pages": 448,
+    "color": "#1a1c1e"
+  },
+  {
+    "file": "disi-kurdun-ruyalari.md",
+    "title": "Dişi Kurdun Rüyaları",
+    "author": "Cengiz Aytmatov",
+    "status": "done",
+    "pages": 384,
+    "color": "#e3e0d8"
+  },
+  {
+    "file": "esrarengiz-kelimeler.md",
+    "title": "Esrarengiz Kelimeler",
+    "author": "Almila Aydın",
+    "status": "done",
+    "pages": 224,
+    "color": "#b7d4c8"
+  },
+  {
+    "file": "elveda-gulsari.md",
+    "title": "Elveda Gülsarı",
+    "author": "Cengiz Aytmatov",
+    "status": "done",
+    "pages": 224,
+    "color": "#e5e2da"
+  },
+  {
+    "file": "hayvan-ciftligi.md",
+    "title": "Hayvan Çiftliği",
+    "author": "George Orwell",
+    "status": "done",
+    "pages": 152,
+    "color": "#d42c7a"
+  },
+  {
+    "file": "de-buyutme.md",
+    "title": "De Büyütme",
+    "author": "Ayhan Şensoy",
+    "status": "done",
+    "pages": 192,
+    "color": "#212124"
+  },
+  {
+    "file": "bir-omur-nasil-yasanir.md",
+    "title": "Bir Ömür Nasıl Yaşanır?",
+    "author": "İlber Ortaylı",
+    "status": "done",
+    "pages": 288,
+    "color": "#2d526e"
+  },
+  {
+    "file": "sevdalim-hayat.md",
+    "title": "Sevdalım Hayat",
+    "author": "Zülfü Livaneli",
+    "status": "done",
+    "pages": 548,
+    "color": "#cfdbe0"
+  },
+  {
+    "file": "papazin-kizi.md",
+    "title": "Papazın Kızı",
+    "author": "George Orwell",
+    "status": "done",
+    "pages": 328,
+    "color": "#1c1c1e"
+  },
+  {
+    "file": "toprak-ana.md",
+    "title": "Toprak Ana",
+    "author": "Cengiz Aytmatov",
+    "status": "done",
+    "pages": 136,
+    "color": "#e3e0d8"
+  },
+  {
+    "file": "sultanmurat.md",
+    "title": "Sultanmurat",
+    "author": "Cengiz Aytmatov",
+    "status": "done",
+    "pages": 136,
+    "color": "#e3e0d8"
+  },
+  {
+    "file": "kuyucakli-yusuf.md",
+    "title": "Kuyucaklı Yusuf",
+    "author": "Sabahattin Ali",
+    "status": "done",
+    "pages": 224,
+    "color": "#1f2124"
+  },
+  {
+    "file": "beyaz-gemi.md",
+    "title": "Beyaz Gemi",
+    "author": "Cengiz Aytmatov",
+    "status": "done",
+    "pages": 168,
+    "color": "#e3e0d8"
+  },
+  {
+    "file": "gun-olur-asra-bedel.md",
+    "title": "Gün Olur Asra Bedel",
+    "author": "Cengiz Aytmatov",
+    "status": "done",
+    "pages": 416,
+    "color": "#e3e0d8"
+  },
+  {
+    "file": "son-ada.md",
+    "title": "Son Ada",
+    "author": "Zülfü Livaneli",
+    "status": "done",
+    "pages": 196,
+    "color": "#2b6ca3"
+  },
+  {
+    "file": "harry-potter-ve-sirlar-odasi.md",
+    "title": "Harry Potter ve Sırlar Odası",
+    "author": "J.K. Rowling",
+    "status": "done",
+    "pages": 316,
+    "color": "#1c3659"
+  },
+  {
+    "file": "cumhuriyet.md",
+    "title": "Cumhuriyet",
+    "author": "Turgut Özakman",
+    "status": "done",
+    "pages": 440,
+    "color": "#ded5c5"
+  },
+  {
+    "file": "dirilis-canakkale-1915.md",
+    "title": "Diriliş - Çanakkale 1915",
+    "author": "Turgut Özakman",
+    "status": "done",
     "pages": 688,
-    "date": "2026-10-14",
-    "color": "#4d351d"
+    "color": "#ded5c5"
   },
   {
-    "file": "neuromancer.md",
-    "title": "Neuromancer",
-    "author": "William Gibson",
-    "status": "finished",
-    "rating": "4.5/5",
-    "pages": 271,
-    "date": "2026-11-03",
-    "color": "#1d2b42"
+    "file": "gormek.md",
+    "title": "Görmek",
+    "author": "José Saramago",
+    "status": "done",
+    "pages": 324,
+    "color": "#e8dec8"
   },
   {
-    "file": "the-unix-programming-environment.md",
-    "title": "The Unix Programming Environment",
-    "author": "Brian W. Kernighan & Rob Pike",
-    "status": "reading",
-    "rating": "",
-    "pages": 357,
-    "color": "#1b382c"
+    "file": "yasam-ve-olum-yorgunu.md",
+    "title": "Yaşam ve Ölüm Yorgunu",
+    "author": "Mo Yan",
+    "status": "done",
+    "pages": 936,
+    "color": "#d62976"
   },
-  "clean-code.md"
+  {
+    "file": "bogulmamak-icin.md",
+    "title": "Boğulmamak İçin",
+    "author": "George Orwell",
+    "status": "done",
+    "pages": 256,
+    "color": "#1a1c1f"
+  },
+  {
+    "file": "ziyaretci.md",
+    "title": "Ziyaretçi",
+    "author": "Patrick Carman",
+    "status": "done",
+    "pages": 224,
+    "color": "#3a4559"
+  }
 ]
